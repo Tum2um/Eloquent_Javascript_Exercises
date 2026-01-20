@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>hello</title>
+</head>
+
+<body>
+  <script>
+  // Chessboard
+  let size = 8;
+  let board = "";
+  for(row = 0; row < size; row++){
+    for(col = 0; col < size; col++){
+      if((row + col) % 2 === 0){
+        board += " ";
+      } else{
+        board += "#";
+      }
+    }
+    board += "\n"
+  }
+  console.log(board);
+  </script>
+</body>
+
+</html>
